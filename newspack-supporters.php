@@ -294,7 +294,7 @@ class Newspack_Supporters {
 				$logo_html = '';
 		 		$logo_atts = wp_get_attachment_image_src( $supporter_logo, 'full' );
 		 		if ( $logo_atts ) {
-		 			$logo_html = '<figure class="wp-block-image supporter-image"><img class="aligncenter" src="' . esc_attr( $logo_atts[0] ) . '" /></figure>';
+		 			$logo_html = '<figure class="wp-block-image supporter-image"><img class="aligncenter" src="' . esc_attr( $logo_atts[0] ) . '" alt="' . esc_attr( $supporter->post_title ) . '" /></figure>';
 		 		}
 
 		 		if ( $logo_html && $supporter_url ) {
